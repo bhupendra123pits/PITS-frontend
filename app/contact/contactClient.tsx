@@ -129,6 +129,7 @@ export default function ContactClient() {
       });
       const data = await res.json();
       if (data.success) {
+        window.gtag?.("event", "contact_form_submit");
         setSubmitted(true);
       } else {
         setError(data.error || "Something went wrong. Please try again.");
@@ -343,6 +344,7 @@ export default function ContactClient() {
               href="https://wa.me/919811018501?text=Hi%2C%20I%20have%20a%20question%20about%20Professional%20IT%20Services"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => window.gtag?.("event", "contact_whatsapp_click")}
               style={{ display: "flex", alignItems: "center", gap: "12px", background: "#25D366", borderRadius: "6px", padding: "10px 14px", textDecoration: "none", marginBottom: "16px" }}
             >
               <div style={{ width: "32px", height: "32px", borderRadius: "6px", background: "rgba(255,255,255,0.2)", flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>

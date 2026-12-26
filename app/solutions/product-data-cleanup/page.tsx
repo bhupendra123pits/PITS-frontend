@@ -50,7 +50,7 @@ const problems = [
   },
   {
     title: "Inconsistent formatting",
-    body: "Mixed units, inconsistent capitalisation, non-standard values — breaking filters and bulk exports.",
+    body: "Mixed units, inconsistent capitalization, non-standard values — breaking filters and bulk exports.",
   },
 ];
 
